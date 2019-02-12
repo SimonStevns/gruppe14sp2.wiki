@@ -18,7 +18,7 @@
 
 **stk. 8** Ved en forventnings afstemning i gruppen, har gruppen aftalt at hårdt arbejde er vigtigere end karakteren, derfor vil arbejdsprocessen tage udgangspunkt i at lære, udvikle sig og lave et arbejde med kvalitet, som vi kan stå inde for.
 
-**stk. 8.1** Målet med projektet er en bestået karakter, da læring og udvikling er det primære fokus.
+**stk. 8.1** Målet med projektet er en tilfredsstillende karakter, og et produkt vi kan stå inde for.
 
 **stk. 8.2** Vi bestræber os på at mødes 2 gange om ugen, men da skemaet ikke er så fastlagt er det kun hvad vi ser som optimalt.
 
