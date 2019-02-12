@@ -22,15 +22,14 @@
 
 **stk. 8.2** Vi bestræber os på at mødes 2 gange om ugen, men da skemaet ikke er så fastlagt er det kun hvad vi ser som optimalt.
 
-**stk. 8.3** Vores forventninger til læring, i dette projekt forløb berører alle arbejdsprocesser vi skal igennem. Vi forventer at få en forståelse for "Software Engineering", fra idéskabelsen, til færdigt projekt, en forståelse for hvordan vi bruger teorien om computersystemer i praksis, samt at kunne udvikle vores programmerings evner, til et niveau hvorpå vi kan udarbejde et komplet produkt.
  
 **§2 Fremmøde**
 
 **stk. 1** Med mindre der aftales andet, er der mødepligt til alle forelæsninger for alle gruppens medlemmer.
 
-**stk. 2** Med mindre der aftales andet, er der mødetid hver tirsdag kl. 10:00 - 16:00. Dette gælder uanset om der er forelæsning eller ej.
+**stk. 2** Med mindre der aftales andet, er der mødetid hver tirsdag kl. 10:00. Dette gælder uanset om der er forelæsning eller ej.
 
-**stk. 2.1** Med mindre der aftales andet, er der mødetid hver fredag kl. 10:30 - 12:00. Dette gælder uanset om der er forelæsning eller ej.
+**stk. 2.1** Med mindre der aftales andet, er der mødetid hver fredag kl. 10. Dette gælder uanset om der er forelæsning eller ej.
 
 **stk. 3** Individuelt fravær aftales i så god tid som muligt og bør minimeres.
 
