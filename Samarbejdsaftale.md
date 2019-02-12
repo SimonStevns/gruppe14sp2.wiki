@@ -45,6 +45,4 @@
 
 **stk. 1** Tidsplan skal opdateres, re-vurderes og evalueres tirsdag eftermiddag, hvorefter den deles på Discord rundt til alle medlemmer af gruppen.
 
-**stk. 2** Der skal være referent til møderne. Denne arbejdsopgave skiftes gruppemedlemmerne til (rækkefølge er på ugebasis og er anført i referatet for uge 37).
-
-**stk. 3** Hver anden uge tages samarbejdsaftalen op til genforhandling og revurdering (punkter kan fjernes/tilføjes ved god forberedt argumentation).
+**stk. 2** Efter hvert møde sætter gruppen 10 minutter af til at skrive referat, samt opgaver til næste gang.
