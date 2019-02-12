@@ -43,6 +43,4 @@
  
 **§4 Faste rutiner**
 
-**stk. 1** Tidsplan skal opdateres, re-vurderes og evalueres tirsdag eftermiddag, hvorefter den deles på Discord rundt til alle medlemmer af gruppen.
-
-**stk. 2** Efter hvert møde sætter gruppen 10 minutter af til at skrive referat, samt opgaver til næste gang.
+**stk. 1** Efter hvert møde sætter gruppen 10 minutter af til at skrive referat, samt opgaver til næste gang.
