@@ -6,4 +6,4 @@ Møder:
 - Indkaldelse sker til Henrik Hoffmann på hni@ordbogen.com senest 24 timer inden
 - Dagsorden fremsendes sammen med mødeindkaldelse. Ved ændringer fremsendes en opdateret dagsorden efterfølgende.
 - Varighed for møderne er 45 minutter til 1 time
-- Det forventes at alle parter deltager i vejledermødet. Ved sygdom skal der gives besked til Gruppe 9
+- Det forventes at alle parter deltager i vejledermødet. Ved sygdom skal der gives besked til Gruppe 14
