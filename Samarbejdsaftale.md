@@ -33,7 +33,7 @@
 
 **stk. 3** Individuelt fravær aftales i så god tid som muligt og bør minimeres.
 
-**stk. 4** Ved sygdom og hindringer som ikke kan forudses gives der besked på gruppens Discord.
+**stk. 4** Ved sygdom og hindringer som ikke kan forudses gives der besked på gruppens messenger.
  
 **§3 Sanktioner**
 
