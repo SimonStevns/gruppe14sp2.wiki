@@ -20,7 +20,7 @@
 
 **stk. 8.1** Målet med projektet er en bestået karakter, da læring og udvikling er det primære fokus.
 
-**stk. 8.2** Et endeligt forventet antal arbejds timer er ikke fastlagt endnu, da projektet endnu ikke er skudt rigtigt igang. Inden da, forventer vi at bruge den tid, som vi har afsat til vores møder, samt forberedelse. Det betyder at på nuværende tidspunkt har vi afsat 6 timer om ugen, til projektarbejde.
+**stk. 8.2** Vi bestræber os på at mødes 2 gange om ugen, men da skemaet ikke er så fastlagt er det kun hvad vi ser som optimalt.
 
 **stk. 8.3** Vores forventninger til læring, i dette projekt forløb berører alle arbejdsprocesser vi skal igennem. Vi forventer at få en forståelse for "Software Engineering", fra idéskabelsen, til færdigt projekt, en forståelse for hvordan vi bruger teorien om computersystemer i praksis, samt at kunne udvikle vores programmerings evner, til et niveau hvorpå vi kan udarbejde et komplet produkt.
  
