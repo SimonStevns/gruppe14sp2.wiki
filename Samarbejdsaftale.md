@@ -39,7 +39,9 @@
 
 **stk. 1** For små overtrædelser, hvortil der gives en tilpas god (kreativitet belønnes) forklaring, accepteres en undskyldning, samt en mindre bøde i form af en gruppe-bajer.
 
-**stk. 2** Ved gentagne, alvorlige overtrædelser, kan det komme dertil, at det er nødvendigt at smide et medlem af gruppen ud. Her tænkes specielt på manglende aflevering af projektarbejde op til deadline, der vil påføre resten af gruppen unødvendigt stress.
+**stk. 2** For store overtrædelser skal der aftales et gruppemøde med vejleder, for at finde ud af hvad der skal ske.
+
+**stk. 3** Ved gentagne, alvorlige overtrædelser, kan det komme dertil, at det er nødvendigt at smide et medlem af gruppen ud. Her tænkes specielt på manglende aflevering af projektarbejde op til deadline, der vil påføre resten af gruppen unødvendigt stress.
  
 **§4 Faste rutiner**
 
