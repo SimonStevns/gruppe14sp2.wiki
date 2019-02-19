@@ -7,7 +7,7 @@ Kort beskrivelse: Vi startede med at udarbejde projektforslag, samt et problemtr
 | Fælles  |Gennemlæs projektforslag(evt. rette eller tilføje)   | oprindeligt lokale ikke tilgængeligt  |
 | Nicolai |   |   |
 | Simon  |   |   |
-| Morten  |   |   |
+| Morten  |  find projektlokale |   |
 |  Ammar |   |   |
 | Amsal |   |   |
 | Andreas |    |   |
