@@ -22,4 +22,4 @@ Hvilke aktører er der på et bosted?
 
 Information om recepter til patienter?
 
-Hvordan ser journaler ud i jeres system?
+hvad indeholder en journal i jeres system?
