@@ -1,10 +1,12 @@
 # Dag
 
 Kort beskrivelse:
+Vi har i dag startet på vores use case specifikation. Vi har lavet nogle spørgsmål til EG team online, som vi kan understøtte vores problemstilling. Henrik var forbi os fra 12.15 til 13.00 hvor vi fik godkendt vores projektforslag. 
+
 
 | Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
-| Fælles  |Få overblik over hvad GDPR er.  | Rigtig meget larm i projektlokale   |
+| Fælles  |Få overblik over hvad GDPR er. Kig på use-case specifikation. | Rigtig meget larm i projektlokale   |
 | Nicolai |   |   |
 | Simon  |   |   |
 | Morten  |   |   |
