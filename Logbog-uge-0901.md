@@ -22,6 +22,8 @@ hvad ville være den ideelle håndtering for at løse det problem, hvor folk ikk
 
 Hvilke aktører er der på et bosted?
 
+Hvad gør i ved nødssituationer, hvor der er evt. er brug for at tilgå journaler for folk der evt. ikke har adgang?
+
 Information om recepter til patienter?
 
 hvad indeholder en journal i jeres system?
