@@ -6,8 +6,8 @@ Kort beskrivelse: Arbejde videre med inceptionsdokumentet. Uddelegere arbejdsopg
 |---|---|---|
 | Fælles  |  Kigge på hvad der skal udarbejdes til posteren, således gruppen kan arbejde på det fredag |   |
 | Nicolai |   |   |
-| Simon  |   |   |
+| Simon  | Kravspecifikation  |   |
 | Morten  |   |   |
 |  Ammar | Kravspecifikation  |   |
 | Amsal | Risici  |   |
-| Andreas |    |   |
+| Andreas | Forretningsområde/eksisterende løsninger |   |
