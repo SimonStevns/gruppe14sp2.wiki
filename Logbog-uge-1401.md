@@ -4,7 +4,7 @@ Kort beskrivelse: Uge 01 valgte ikke at mødes da der var sygdom, og der var kun
 
 | Hvem  | Næste gang  | Forhindringer  |
 |---|---|---|
-| Fælles  |   |  > Sygdom|
+| Fælles  |   | Sygdom|
 | Nicolai |   |   |
 | Simon  |   |   |
 | Morten  |   |   |
