@@ -8,6 +8,6 @@ Kort beskrivelse: I dag mødes vi hos Simon og Andreas i Cortex Park 24F. Produk
 | Nicolai | Issue Projekt  |   |
 | Simon  | PostQL  |   |
 | Morten  | Issue Projekt  |   |
-|  Ammar | Kontakt Morten   |   |
-| Amsal | Kontakte Morten  |   |
+|  Ammar |   |   |
+| Amsal |  |   |
 | Andreas |  Logind og Hovedskærm.   |   |
